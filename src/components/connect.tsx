@@ -10,7 +10,7 @@ const icons: Record<string, ComponentType<{ className?: string }>> = {
 
 const Connect = () => (
   <section id="connect" className="mx-auto w-full max-w-5xl scroll-mt-20 px-6 py-20 md:py-28">
-    <p className="font-mono text-xs uppercase tracking-[0.2em] text-primary">05 — Connect</p>
+    <p className="font-mono text-xs uppercase tracking-[0.2em] text-primary">06 — Connect</p>
     <h2 className="mt-4 text-4xl font-semibold tracking-tight text-balance md:text-6xl">
       Let&rsquo;s talk.
     </h2>

@@ -4,6 +4,7 @@ import About from "@/components/about";
 import Experience from "@/components/experience";
 import Projects from "@/components/projects";
 import Skills from "@/components/skills";
+import Credentials from "@/components/credentials";
 import Connect from "@/components/connect";
 import SiteFooter from "@/components/site-footer";
 
@@ -16,6 +17,7 @@ const Index = () => (
       <Experience />
       <Projects />
       <Skills />
+      <Credentials />
       <Connect />
     </main>
     <SiteFooter />

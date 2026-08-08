@@ -151,8 +151,7 @@ export const education = [
 
 export const languages = [
   { language: "Spanish", level: "Native" },
-  { language: "English", level: "C1" },
-  { language: "German", level: "B2" },
+  { language: "English", level: "C2" },
 ];
 
 export const connect = {
@@ -182,4 +181,5 @@ export const navLinks = [
   { label: "Experience", href: "#experience" },
   { label: "Projects", href: "#projects" },
   { label: "Skills", href: "#skills" },
+  { label: "Credentials", href: "#credentials" },
 ];
