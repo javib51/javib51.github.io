@@ -3,7 +3,7 @@ import Section from "@/components/section";
 
 const About = () => (
   <Section id="about" index="01" heading="About">
-    <h2 className="mt-4 max-w-xl text-3xl font-semibold tracking-tight text-balance md:text-4xl">
+    <h2 className="mt-4 max-w-2xl text-3xl font-bold tracking-tight text-balance md:text-4xl">
       {about.heading}
     </h2>
     <div className="mt-8 max-w-2xl space-y-5">

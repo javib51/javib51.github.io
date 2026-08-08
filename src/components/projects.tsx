@@ -11,10 +11,10 @@ const Projects = () => (
           <Card
             key={project.title}
             {...(project.href ? { href: project.href, target: "_blank", rel: "noreferrer" } : {})}
-            className="group flex flex-col rounded-lg border border-border bg-card p-6 transition-colors hover:border-primary/40"
+            className="group flex flex-col rounded-lg border border-border bg-card/85 p-6 shadow-sm shadow-stone-200/80 transition-colors hover:border-primary/40 hover:bg-card"
           >
             <div className="flex items-start justify-between gap-3">
-              <h3 className="text-base font-semibold tracking-tight">{project.title}</h3>
+              <h3 className="text-base font-bold tracking-tight">{project.title}</h3>
               {project.href ? (
                 <ArrowUpRight
                   className="mt-0.5 h-4 w-4 shrink-0 text-muted-foreground transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-primary"
@@ -29,7 +29,7 @@ const Projects = () => (
               {project.stack.map((tech) => (
                 <span
                   key={tech}
-                  className="rounded-full bg-accent px-2.5 py-1 text-xs font-medium text-accent-foreground"
+                  className="rounded-full border border-primary/15 bg-primary/10 px-2.5 py-1 text-xs font-medium text-foreground"
                 >
                   {tech}
                 </span>

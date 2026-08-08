@@ -31,7 +31,7 @@ export const experience: Experience[] = [
   {
     role: "Software Engineer, Platform Engineering",
     company: "Kry / LIVI",
-    period: "Sep 2020 - Present",
+    period: "2020 - Present",
     points: [
       "Drive cross-team platform initiatives across developer experience, data platforms, reliability, and AWS cloud infrastructure.",
       "Modernise Kry's data platform by migrating from a legacy proprietary orchestration system to Dagster, dbt, and Sling, simplifying operations and moving Analytics toward self-service workflows.",
@@ -44,7 +44,7 @@ export const experience: Experience[] = [
   {
     role: "Co-Founder & CTO",
     company: "Grape",
-    period: "Apr 2020 - Mar 2022",
+    period: "2020 - 2022",
     points: [
       "Built an ML-powered receipt-scanning and expiry-prediction product using Python and AWS Step Functions.",
       "Owned backend architecture, infrastructure, mobile delivery, and technical decisions from discovery through implementation.",
@@ -53,7 +53,7 @@ export const experience: Experience[] = [
   {
     role: "Thesis Worker",
     company: "Eficode",
-    period: "Nov 2019 - Sep 2020",
+    period: "2019 - 2020",
     points: [
       "Researched and implemented zero-downtime database schema migration using Terraform, Aurora MySQL, and Go.",
       "Built Terraform-based infrastructure modules for production systems.",
@@ -62,7 +62,7 @@ export const experience: Experience[] = [
   {
     role: "Co-Founder & CTO",
     company: "Trukatu",
-    period: "Jan 2019 - Jan 2020",
+    period: "2019 - 2020",
     points: [
       "Built a peer-to-peer rental platform for outdoor equipment, owning backend services, mobile delivery, and cloud infrastructure.",
     ],
@@ -70,7 +70,7 @@ export const experience: Experience[] = [
   {
     role: "Software Engineer",
     company: "Vipera Plc",
-    period: "Oct 2017 - Jul 2018",
+    period: "2017 - 2018",
     points: [
       "Tech lead on multiple fintech projects, contributing to architecture and system design.",
     ],

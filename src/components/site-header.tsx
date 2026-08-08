@@ -1,7 +1,7 @@
 import { navLinks, profile } from "@/lib/content";
 
 const SiteHeader = () => (
-  <header className="sticky top-0 z-50 border-b border-border/70 bg-background/80 backdrop-blur">
+  <header className="sticky top-0 z-50 border-b border-border/80 bg-background/85 backdrop-blur-xl">
     <div className="mx-auto flex h-16 w-full max-w-5xl items-center justify-between px-6">
       <a href="#top" className="text-[15px] font-semibold tracking-tight">
         {profile.name}
@@ -20,7 +20,7 @@ const SiteHeader = () => (
         ))}
         <a
           href="#connect"
-          className="rounded-full bg-primary px-4 py-1.5 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90"
+          className="rounded-full bg-primary px-4 py-1.5 text-sm font-medium text-primary-foreground shadow-sm shadow-primary/20 transition-opacity hover:opacity-90"
         >
           Connect
         </a>
@@ -28,7 +28,7 @@ const SiteHeader = () => (
 
       <a
         href="#connect"
-        className="rounded-full bg-primary px-4 py-1.5 text-sm font-medium text-primary-foreground md:hidden"
+        className="rounded-full bg-primary px-4 py-1.5 text-sm font-medium text-primary-foreground shadow-sm shadow-primary/20 md:hidden"
       >
         Connect
       </a>
